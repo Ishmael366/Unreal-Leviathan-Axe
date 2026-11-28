@@ -1,27 +1,13 @@
-# Leviathan Axe Throw & Recall
+# Axe Throw & Recall
 
-An Unreal Engine Blueprint mechanic for aiming, throwing, sticking an axe to a surface, and recalling it to the character.
+A third-person weapon interaction built around throwing an axe, sticking it to a world surface, and recalling it back into the character’s hand.
 
-![Axe throw and recall preview](Imgs%20%26%20GIFs/GodOfWarAxeMechanicGIF.gif)
+## Build and run
+
+Run `python3 restore_assets.py` to retrieve the original large build assets from this repository’s release.
+
+Open `KratosAxe_System.uproject` in the Unreal Engine version specified by that project. Build/package through Unreal Editor or its Automation Tool.
 
 ## Project files
 
-- [Blueprint system documentation](GodOfWar-AxeMechanic_System.md)
-- [Exported project information](Exported_Project.md)
-- [Images and animation previews](Imgs%20%26%20GIFs/)
-
-## Features
-
-- Aim and throw interaction
-- Surface impact and attachment
-- Recall during flight or after impact
-- Character-hand attachment and animation setup
-
-License and permission information is retained with the project files.
-
-## Download project and build
-
-- [Unreal Engine source project](https://github.com/Ishmael366/Unreal-FPS-Game/releases/download/axe-project-recovery/OoA7KNfA80k-source-1GaATKMZ1h7oayfL7KOSRWKX92EMh6kIu.rar)
-- [Downloadable build](https://github.com/Ishmael366/Unreal-FPS-Game/releases/download/axe-project-recovery/OoA7KNfA80k-build-1BkofqbtocT5YboR9fgCHvrDBNJhJpVKJ.rar)
-
-Both archives passed integrity checks. The source contains an Unreal project and 345 asset files. The build has not been run or tested here.
+The actual source files, configuration, and included assets are stored in this repository. Original documentation is retained under `docs/Source-README.md` when supplied. Original license and copyright notices remain with the source.
